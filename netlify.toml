@@ -1,0 +1,8 @@
+# Configuração do Netlify: publica a pasta site/
+[build]
+  publish = "site"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"

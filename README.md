@@ -1,4 +1,4 @@
-# BARTH. — Social & Content
+# BARTH. — Agência Boutique
 
 Agência de gestão de redes sociais e produção de conteúdo: estratégia, captação presencial de fotografia e vídeo, edição de conteúdos e gestão digital de marcas.
 
@@ -39,3 +39,12 @@ Sem cores adicionais, gradientes, dourado metálico ou efeitos luminosos.
 - Nos SVG, o texto do logótipo está convertido em contornos e não depende de fontes instaladas.
 - Os espaços marcados com [parênteses retos] (fotografias, nome de utilizador, métricas, cliente, data) são campos de exemplo a substituir.
 - A versão editável de todas as pranchas está no canvas de design no claude.ai.
+
+## Site
+
+O site está na pasta [`site/`](site/) (HTML estático, sem dependências) e é publicado pelo Netlify, configurado em `netlify.toml`.
+
+- `site/index.html`: página inicial
+- `site/obrigado.html`: página mostrada depois de enviar o formulário "Pedir proposta" (Netlify Forms)
+- `site/assets/`: logótipos, imagens e vídeo
+- `site/robots.txt` e `site/sitemap.xml`: usam `https://www.barth.pt/`; trocar se o domínio for outro (também em `index.html`, nas tags `canonical`, `og:` e no JSON-LD)
